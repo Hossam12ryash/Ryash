@@ -25,7 +25,7 @@ class TransactionTile extends StatelessWidget {
           color: colors.onPrimaryContainer,
         ),
       ),
-      title: Text(_localizedTitle(l10n, transaction.titleKey)),
+      title: Text(transaction.title),
       subtitle: Text(
         '${_localizedCategory(l10n, transaction.categoryKey)} · $date',
       ),
@@ -36,23 +36,13 @@ class TransactionTile extends StatelessWidget {
     );
   }
 
-  String _localizedTitle(AppLocalizations l10n, String key) {
-    return switch (key) {
-      'monthlySalary' => l10n.monthlySalary,
-      'groceryMarket' => l10n.groceryMarket,
-      'electricityBill' => l10n.electricityBill,
-      'freelanceProject' => l10n.freelanceProject,
-      'coffeeShop' => l10n.coffeeShop,
-      _ => key,
-    };
-  }
-
   String _localizedCategory(AppLocalizations l10n, String key) {
     return switch (key) {
       'income' => l10n.income,
       'shopping' => l10n.shopping,
       'utilities' => l10n.utilities,
       'food' => l10n.food,
+      'other' => l10n.otherCategory,
       _ => key,
     };
   }

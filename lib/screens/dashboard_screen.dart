@@ -1,25 +1,27 @@
 import 'package:flutter/material.dart';
 
-import '../data/sample_transactions.dart';
 import '../l10n/app_localizations.dart';
+import '../models/transaction.dart';
 import '../widgets/account_balance_card.dart';
 import '../widgets/summary_card.dart';
 import '../widgets/transaction_tile.dart';
 
 class DashboardScreen extends StatelessWidget {
-  const DashboardScreen({super.key});
+  const DashboardScreen({super.key, required this.transactions});
+
+  final List<FinanceTransaction> transactions;
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-    final income = sampleTransactions
+    final income = transactions
         .where((transaction) => transaction.isIncome)
         .fold<double>(0, (total, transaction) => total + transaction.amount);
-    final expenses = sampleTransactions
+    final expenses = transactions
         .where((transaction) => !transaction.isIncome)
         .fold<double>(0, (total, transaction) => total + transaction.amount);
-    final balance = 5280 + income - expenses;
-    final recent = [...sampleTransactions]
+    final balance = income - expenses;
+    final recent = [...transactions]
       ..sort((a, b) => b.date.compareTo(a.date));
 
     return ListView(
@@ -63,23 +65,24 @@ class DashboardScreen extends StatelessWidget {
               ),
         ),
         const SizedBox(height: 8),
-        Card(
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-            child: Column(
-              children: recent
-                  .take(3)
-                  .map((transaction) =>
-                      TransactionTile(transaction: transaction))
-                  .toList(),
+        if (recent.isEmpty)
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 20),
+            child: Text(l10n.noTransactions),
+          )
+        else
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+              child: Column(
+                children: recent
+                    .take(3)
+                    .map((transaction) =>
+                        TransactionTile(transaction: transaction))
+                    .toList(),
+              ),
             ),
           ),
-        ),
-        const SizedBox(height: 4),
-        Text(
-          l10n.sampleDataNotice,
-          style: Theme.of(context).textTheme.bodySmall,
-        ),
       ],
     );
   }
