@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 
-import '../l10n/app_localizations.dart';
-
 class AccountBalanceCard extends StatelessWidget {
   const AccountBalanceCard({super.key, required this.balance});
 
@@ -10,7 +8,6 @@ class AccountBalanceCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
-    final l10n = AppLocalizations.of(context)!;
 
     return Card(
       color: colors.primary,
@@ -30,22 +27,6 @@ class AccountBalanceCard extends StatelessWidget {
                     color: colors.onPrimary,
                     fontWeight: FontWeight.bold,
                   ),
-            ),
-            const SizedBox(height: 12),
-            Row(
-              children: [
-                Icon(Icons.credit_card, color: colors.onPrimary, size: 18),
-                const SizedBox(width: 8),
-                Text(
-                  l10n.primaryAccount,
-                  style: TextStyle(color: colors.onPrimary),
-                ),
-                const Spacer(),
-                Text(
-                  '•••• 2486',
-                  style: TextStyle(color: colors.onPrimary),
-                ),
-              ],
             ),
           ],
         ),
