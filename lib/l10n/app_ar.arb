@@ -1,0 +1,23 @@
+{
+  "@@locale": "ar",
+  "appTitle": "رياش",
+  "dashboard": "لوحة التحكم",
+  "transactions": "المعاملات",
+  "accountBalance": "رصيد الحساب",
+  "primaryAccount": "الحساب الرئيسي",
+  "welcomeBack": "مرحبًا بعودتك",
+  "income": "الدخل",
+  "expenses": "المصروفات",
+  "recentTransactions": "المعاملات الأخيرة",
+  "sampleDataNotice": "بيانات تجريبية للعرض",
+  "switchToDarkTheme": "التبديل إلى المظهر الداكن",
+  "switchToLightTheme": "التبديل إلى المظهر الفاتح",
+  "monthlySalary": "الراتب الشهري",
+  "groceryMarket": "متجر البقالة",
+  "electricityBill": "فاتورة الكهرباء",
+  "freelanceProject": "مشروع عمل حر",
+  "coffeeShop": "مقهى",
+  "shopping": "التسوق",
+  "utilities": "الخدمات",
+  "food": "الطعام"
+}
