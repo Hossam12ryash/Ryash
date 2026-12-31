@@ -1,0 +1,23 @@
+{
+  "@@locale": "en",
+  "appTitle": "Ryash",
+  "dashboard": "Dashboard",
+  "transactions": "Transactions",
+  "accountBalance": "Account balance",
+  "primaryAccount": "Primary account",
+  "welcomeBack": "Welcome back",
+  "income": "Income",
+  "expenses": "Expenses",
+  "recentTransactions": "Recent transactions",
+  "sampleDataNotice": "Sample data for demonstration",
+  "switchToDarkTheme": "Switch to dark theme",
+  "switchToLightTheme": "Switch to light theme",
+  "monthlySalary": "Monthly salary",
+  "groceryMarket": "Grocery market",
+  "electricityBill": "Electricity bill",
+  "freelanceProject": "Freelance project",
+  "coffeeShop": "Coffee shop",
+  "shopping": "Shopping",
+  "utilities": "Utilities",
+  "food": "Food"
+}

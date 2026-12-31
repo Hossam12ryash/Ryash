@@ -1,0 +1,23 @@
+{
+  "@@locale": "ru",
+  "appTitle": "Рияш",
+  "dashboard": "Обзор",
+  "transactions": "Операции",
+  "accountBalance": "Баланс счета",
+  "primaryAccount": "Основной счет",
+  "welcomeBack": "С возвращением",
+  "income": "Доходы",
+  "expenses": "Расходы",
+  "recentTransactions": "Последние операции",
+  "sampleDataNotice": "Демонстрационные данные",
+  "switchToDarkTheme": "Включить темную тему",
+  "switchToLightTheme": "Включить светлую тему",
+  "monthlySalary": "Месячная зарплата",
+  "groceryMarket": "Продуктовый магазин",
+  "electricityBill": "Счет за электричество",
+  "freelanceProject": "Проект фриланса",
+  "coffeeShop": "Кофейня",
+  "shopping": "Покупки",
+  "utilities": "Коммунальные услуги",
+  "food": "Еда"
+}
